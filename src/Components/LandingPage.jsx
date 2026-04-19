@@ -3,6 +3,7 @@ export const LandingPage = () => {
         <div className="landing-page">
 Landing page
 Content has been changed.
+New content
             </div>
     )
 }
